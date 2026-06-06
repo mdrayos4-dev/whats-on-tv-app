@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "What's on TV",
+    "slug": "whats-on-tv-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D0D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need camera access to identify TV shows and movies by capturing the screen",
+        "NSMicrophoneUsageDescription": "We need microphone access to identify TV shows and movies by recording audio"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0D0D"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "We need camera access to identify TV shows and movies"
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "We need microphone access to identify TV shows and movies"
+        }
+      ]
+    ]
+  }
+}
